@@ -1,5 +1,6 @@
 # EXPERIMENT: FACE DETECTION USING HAAR CASCADES WITH OPENCV AND MATPLOTLIB
-
+## Reg No: 212225100037
+## Name: Ratnapala P
 ## AIM
 
 To write a Python program using OpenCV to perform the following image manipulations:
